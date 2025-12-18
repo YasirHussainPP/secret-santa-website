@@ -1,0 +1,33 @@
+.featuredSection {
+  padding: 3rem 5%;
+  text-align: center;
+  margin-top: 3rem;
+}
+
+.sectionTitle {
+  font-size: 2.8rem;
+  color: var(--text-light);
+  margin-bottom: 3.5rem;
+  position: relative;
+  display: inline-block;
+}
+
+.sectionTitle::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: -15px;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 4px;
+  background-color: var(--accent-green);
+  border-radius: 2px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}

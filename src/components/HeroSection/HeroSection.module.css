@@ -1,0 +1,62 @@
+.heroSection {
+  position: relative;
+  height: 65vh; /* Adjust height as needed */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin-top: 100px;
+  padding-bottom: 150px;
+  padding-top: 100px; /* Space for fixed header */
+  background-size: cover;
+  background-position: center;
+  margin-bottom: 4rem; /* Space below hero */
+  background-image: url('../../assets/hero-bg.jpg');
+}
+
+
+
+.heroContent {
+   /* Background image */
+  background-size: cover;
+  background-position: center;
+  background-color: var(--glass-bg);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--glass-border);
+  padding: 3rem 4rem;
+  border-radius: 15px;
+  max-width: 800px;
+  
+}
+
+.heroTitle {
+  font-size: 3.5rem;
+  color: var(--text-light);
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+.heroSubtitle {
+  font-size: 1.4rem;
+  color: var(--text-light);
+  margin-bottom: 2.5rem;
+  opacity: 0.8;
+}
+
+.ctaButton {
+  background-color: var(--accent-red);
+  color: white;
+  border: none;
+  padding: 1.2rem 3rem;
+  border-radius: 10px;
+  font-size: 1.3rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  font-weight: bold;
+}
+
+.ctaButton:hover {
+  background-color: var(--button-hover-bg);
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
