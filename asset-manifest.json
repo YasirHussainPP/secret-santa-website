@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/secret-santa-website/static/css/main.1e7c131a.css",
+    "main.js": "/secret-santa-website/static/js/main.6cddeebd.js",
+    "static/js/453.e64fef02.chunk.js": "/secret-santa-website/static/js/453.e64fef02.chunk.js",
+    "static/media/gift-box-1.png": "/secret-santa-website/static/media/gift-box-1.27f46a055ef322f57866.png",
+    "static/media/gift-box-2.png": "/secret-santa-website/static/media/gift-box-2.604c8505fd9ecaded8bd.png",
+    "static/media/gift-box-3.png": "/secret-santa-website/static/media/gift-box-3.3ea3b44005344b8711c7.png",
+    "static/media/hero-bg.jpg": "/secret-santa-website/static/media/hero-bg.1cb2addc68a025dbdcfa.jpg",
+    "static/media/snow-particles.png": "/secret-santa-website/static/media/snow-particles.c0db134e0294b16ad222.png",
+    "index.html": "/secret-santa-website/index.html",
+    "main.1e7c131a.css.map": "/secret-santa-website/static/css/main.1e7c131a.css.map",
+    "main.6cddeebd.js.map": "/secret-santa-website/static/js/main.6cddeebd.js.map",
+    "453.e64fef02.chunk.js.map": "/secret-santa-website/static/js/453.e64fef02.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1e7c131a.css",
+    "static/js/main.6cddeebd.js"
+  ]
+}
