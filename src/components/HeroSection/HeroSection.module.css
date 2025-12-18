@@ -34,13 +34,14 @@
   color: var(--text-light);
   margin-bottom: 1rem;
   line-height: 1.2;
+  background: radial-gradient(black, transparent);
 }
 
 .heroSubtitle {
   font-size: 1.4rem;
   color: var(--text-light);
   margin-bottom: 2.5rem;
-  opacity: 0.8;
+  background: radial-gradient(black, transparent);
 }
 
 .ctaButton {

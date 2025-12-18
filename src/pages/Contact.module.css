@@ -1,0 +1,168 @@
+.pageContainer {
+  min-height: 100vh;
+  padding: 140px 5% 4rem; /* Top padding clears the fixed header */
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; /* Aligns to top, but centered horizontally */
+}
+
+/* Main Glass Card Wrapper */
+.glassWrapper {
+  display: flex;
+  flex-direction: row; /* Side by side layout */
+  width: 100%;
+  max-width: 1000px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  overflow: hidden; /* Ensures child elements don't spill out */
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+/* Left Side: Form Section */
+.formSection {
+  flex: 3; /* Takes up 60-70% of the width */
+  padding: 3rem;
+}
+
+.title {
+  font-size: 2.5rem;
+  color: var(--text-light);
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 2.5rem;
+  line-height: 1.6;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+}
+
+.inputGroup label {
+  font-size: 0.9rem;
+  color: var(--accent-green);
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+}
+
+.inputGroup input,
+.inputGroup textarea {
+  background: rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  padding: 1rem;
+  color: white;
+  font-size: 1rem;
+  font-family: inherit;
+  transition: all 0.3s ease;
+}
+
+.inputGroup input:focus,
+.inputGroup textarea:focus {
+  outline: none;
+  background: rgba(0, 0, 0, 0.4);
+  border-color: var(--accent-green);
+  box-shadow: 0 0 10px rgba(42, 138, 78, 0.2);
+}
+
+.submitButton {
+  background-color: var(--accent-red);
+  color: white;
+  border: none;
+  padding: 1rem;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.submitButton:hover {
+  background-color: #c93b4f;
+  transform: translateY(-2px);
+}
+
+/* Right Side: Info Section */
+.infoSection {
+  flex: 2; /* Takes up 30-40% of the width */
+  background: linear-gradient(135deg, rgba(42, 138, 78, 0.2), rgba(0, 0, 0, 0.4));
+  padding: 3rem;
+  border-left: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: var(--text-light);
+}
+
+.infoBlock {
+  margin-bottom: 3rem;
+}
+
+.infoBlock h3 {
+  font-size: 1.4rem;
+  color: var(--accent-green); /* Using the green accent text here */
+  margin-bottom: 0.8rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding-bottom: 0.5rem;
+  display: inline-block;
+}
+
+.infoBlock p {
+  margin: 0.3rem 0;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.socials {
+  display: flex;
+  gap: 1.5rem;
+  margin-top: auto; /* Pushes to bottom if space permits */
+}
+
+.socialIcon {
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: transform 0.2s;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 10px;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.socialIcon:hover {
+  transform: scale(1.1);
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Responsive Design: Stack columns on mobile */
+@media (max-width: 768px) {
+  .glassWrapper {
+    flex-direction: column;
+  }
+  
+  .infoSection {
+    border-left: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 2rem;
+  }
+  
+  .formSection {
+    padding: 2rem;
+  }
+}

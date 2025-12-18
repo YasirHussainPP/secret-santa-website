@@ -1,0 +1,83 @@
+.pageContainer {
+  padding: 140px 5% 5rem;
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: center;
+  color: white;
+}
+
+.mainTitle {
+  font-size: 3rem;
+  margin-bottom: 3rem;
+}
+
+.redText { color: var(--accent-red); }
+
+/* Glass Containers */
+.howItWorksContainer, .missionContainer {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 3rem;
+  margin-bottom: 3rem;
+}
+
+.sectionTitle {
+  font-size: 2rem;
+  margin-bottom: 2.5rem;
+}
+
+/* Steps Layout */
+.stepsWrapper {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  position: relative;
+}
+
+.stepCard {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  padding: 2rem 1rem;
+  flex: 1;
+  z-index: 2;
+  transition: transform 0.3s ease;
+}
+
+.redGlow { box-shadow: 0 0 15px rgba(176, 42, 58, 0.2); }
+.greenGlow { box-shadow: 0 0 15px rgba(42, 138, 78, 0.2); border-color: var(--accent-green); }
+
+.icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.stepCard h3 {
+  font-size: 1.1rem;
+  line-height: 1.4;
+}
+
+.connectorLine {
+  position: absolute;
+  top: 50%;
+  left: 10%;
+  right: 10%;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.1);
+  z-index: 1;
+}
+
+.missionText {
+  line-height: 1.8;
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.8);
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .stepsWrapper { flex-direction: column; }
+  .connectorLine { display: none; }
+}

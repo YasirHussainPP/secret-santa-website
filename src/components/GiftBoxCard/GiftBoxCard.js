@@ -8,7 +8,7 @@ const GiftBoxCard = ({ imageUrl, name, price }) => {
       <div className={styles.info}>
         <h3 className={styles.name}>{name}</h3>
         <p className={styles.price}>${price.toFixed(2)}</p>
-        <button className={styles.viewButton}>View Details</button>
+        <button className={styles.viewButton}>View Details</button> {/* This is the button you requested */}
       </div>
     </div>
   );
