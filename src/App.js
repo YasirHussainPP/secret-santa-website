@@ -1,22 +1,28 @@
-import React from 'react';
+import React, { useState } from 'react'; // Import useState
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import './App.css'; 
 
-// Import Components
 import Header from './components/Header/Header';
+import AuthModal from './components/AuthModal/AuthModal'; // Import the Modal
 
-// Import Pages
 import Home from './pages/Home';
 import Products from './pages/Products';
 import About from './pages/About';
 import Contact from './pages/Contact';
 
 function App() {
+  // State to control modal visibility
+  const [isAuthModalOpen, setIsAuthModalOpen] = useState(false);
+
+  // Functions to open/close
+  const openAuthModal = () => setIsAuthModalOpen(true);
+  const closeAuthModal = () => setIsAuthModalOpen(false);
+
   return (
     <Router>
       <div className="App">
-        {/* Header stays outside Routes so it's visible on all pages */}
-        <Header />
+        {/* Pass the open function to Header */}
+        <Header onOpenAuth={openAuthModal} />
         
         <main>
           <Routes>
@@ -26,6 +32,9 @@ function App() {
             <Route path="/contact" element={<Contact />} />
           </Routes>
         </main>
+
+        {/* Render the Modal conditionally, outside the Routes */}
+        <AuthModal isOpen={isAuthModalOpen} onClose={closeAuthModal} />
       </div>
     </Router>
   );
